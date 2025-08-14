@@ -64,7 +64,7 @@ This section contains supporting information that complements the requirements s
 
 ## 2.2. Supporting Information
 
-- [Article: How to Prepare for a Job Interview](https://www.indeed.com/career-advice/interviewing/job-interview-tips)  
+- [Interview Tips](https://nationalcareers.service.gov.uk/careers-advice/interview-advice)  
 - [Study: Use of Artificial Intelligence for Interview Training](https://arxiv.org/abs/2303.07821)  
 - [Common Job Interview Questions Guide](https://www.glassdoor.com/Interview/index.htm)  
 

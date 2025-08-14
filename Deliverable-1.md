@@ -52,3 +52,38 @@ Target users:
 10. **Safety/security:** Data encryption and access control.
 11. **Physical/mental considerations:** Designed to avoid cognitive overload and encourage motivation.
 
+# 2. References
+
+This section contains supporting information that complements the requirements specification of the **Text-based AI Web Assistant** for interview preparation.
+
+## 2.1. Sample Input/Output Formats
+
+**Example interaction:**
+- **Input (user):** "How should I answer the question 'Tell me about yourself'?"
+- **Output (AI):** "Start with a brief summary of your education and experience, then mention your most relevant achievements, and end by explaining why you are a strong candidate for the role."
+
+## 2.2. Supporting Information
+
+- [Article: How to Prepare for a Job Interview](https://www.indeed.com/career-advice/interviewing/job-interview-tips)  
+- [Study: Use of Artificial Intelligence for Interview Training](https://arxiv.org/abs/2303.07821)  
+- [Common Job Interview Questions Guide](https://www.glassdoor.com/Interview/index.htm)  
+
+## 2.3. Problem Description
+
+Many people face difficulties with:
+- Organizing their answers during interviews.
+- Identifying their strengths and communicating them clearly.
+- Managing anxiety and stress in interview situations.
+
+The **AI Web Assistant** solves these problems by offering personalized interview simulations, instant feedback, and complementary resources.
+
+## 2.4. Special Packaging Instructions
+
+Not applicable.  
+The product will be delivered as a web application accessible via browser and internet connection.
+
+## 2.5. Inclusion of These Items in the Requirements
+
+The items in this section are provided as **reference information** and are **not mandatory** parts of the functional scope of the system.
+
+
